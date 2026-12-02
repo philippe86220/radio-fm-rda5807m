@@ -1,3 +1,4 @@
+
 ![IDE Arduino 1.8.19](https://img.shields.io/badge/IDE%20Arduino-1.8.19-00878F)
 ![MiniCore](https://img.shields.io/badge/MiniCore-6F42C1)
 ![ATmega328P](https://img.shields.io/badge/ATmega328P-E67E22)
@@ -97,8 +98,8 @@ Les boutons sont câblés **en pull-down, actifs à l'état haut** : au repos, l
 | 3, 4   | GPIO1, GPIO2 | Non connectées                                |
 | 5      | VCC          | VCC (+ 100 µF et 100 nF)                      |
 | 6      | GND          | GND                                           |
-| 7      | Left Out     | R2 → C5/C6 → jack                             |
-| 8      | Right Out    | R3 → C5/C6 → jack                             |
+| 7      | Left Out     | R2 → C6 → jack                             |
+| 8      | Right Out    | R3 → C5 → jack                             |
 | 9      | RCK          | Non connectée (le module a son propre quartz) |
 | 10     | Antenna      | Fil d'antenne                                 |
 
