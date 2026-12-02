@@ -230,7 +230,7 @@ L'autodécharge du LiFePO4 est très faible : après un an sans utilisation, mon
 Le chargeur **ne distingue pas automatiquement** un LiFePO4 d'un Li-ion : sans réglage, il chargerait jusqu'à 4,2 V. Il faut donc choisir le type pour chaque emplacement :
 
 1. Appuyer **1 fois sur SLOT** pour sélectionner l'emplacement.
-2. Faire **2 appuis courts sur MODE** pour choisir le type **LiFePO4**.
+2. Faire **2 appuis courts sur MODE** puis sélectionnez le type **LiFePO4**.
 3. Appuyer **de nouveau sur SLOT** pour valider.
 4. Recommencer pour chaque emplacement occupé.
 
