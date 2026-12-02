@@ -111,7 +111,7 @@ Le module utilisé intègre déjà les **résistances de pull-up I²C** : il n'e
 
 ### Découplage de l'alimentation
 
-Un circuit numérique ne consomme pas un courant régulier : à chaque front d'horloge ou commutation interne, il absorbe de brefs pics de courant. À cause de la résistance et de l'inductance des pistes et de l'accu, ces pics font chuter localement la tension et créent du bruit qui se propage aux autres composants. Les condensateurs de découplage servent de **petits réservoirs placés au plus près des broches d'alimentation** : ils fournissent instantanément ces pics de courant et absorbent le bruit.
+Un circuit numérique ne consomme pas un courant régulier : à chaque front d'horloge ou commutation interne, il absorbe de brefs pics de courant. À cause de la résistance et de l'inductance des pistes et de l'accu, ces pics font chuter localement la tension et créent du bruit qui se propage aux autres composants. Les **condensateurs de découplage** servent de **petits réservoirs placés au plus près des broches d'alimentation** : ils fournissent instantanément ces pics de courant et absorbent le bruit.
 
 **ATmega328P : C1 et C2 (100 nF céramique)**
 
