@@ -223,7 +223,7 @@ Le choix du LiFePO4 est volontaire : sa tension est proche de celle qu'accepte l
 > 
 > ⚠️ **N'utilisez jamais d'accu Li-ion 3,7 V dans cette radio.**
 
-L'autodécharge du LiFePO4 est très faible : après un an sans utilisation, mon accu (sur un autre montage) n'avait perdu qu'environ 2 % de sa charge.
+L'autodécharge du LiFePO4 est très faible : après un an sans utilisation, mon accu (**sur un autre montage**) n'avait perdu qu'environ 2 % de sa charge.
 
 ### Recharge (chargeur MiBoxer C4)
 
