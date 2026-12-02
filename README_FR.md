@@ -4,6 +4,8 @@
 ![ATmega328P](https://img.shields.io/badge/ATmega328P-E67E22)
 ![RDA5807M](https://img.shields.io/badge/RDA5807M-2563EB)
 
+[English version](README.md)
+
 # Radio FM — ATmega328P + RDA5807M
 
 Petite radio FM autonome, construite autour d'un **ATmega328P** (programmé seul, sans carte Arduino) et d'un module tuner **RDA5807M**, alimentée par un accu **LiFePO4 18500**.
