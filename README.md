@@ -435,7 +435,7 @@ L'ATmega328P est programmé **hors de la radio**, puis inséré sur la carte. Il
 
 ### Méthode A : AVRISP mkII (ou USBasp) + carte de programmation
 
-C'est la méthode que j'utilise, **avec un clone l'AVRISP mkII** et une petite carte de ma fabrication : support pour l'ATmega328P, quartz 16 MHz (utile pour programmer une puce dont les fusibles auraient été réglés sur « quartz externe »), découplage, pull-up de RESET, et connecteurs donnant accès à tous les ports.
+C'est la méthode que j'utilise, **avec un clone de l'AVRISP mkII** et une petite carte de ma fabrication : support pour l'ATmega328P, quartz 16 MHz (utile pour programmer une puce dont les fusibles auraient été réglés sur « quartz externe »), découplage, pull-up de RESET, et connecteurs donnant accès à tous les ports.
 
 ![Carte de programmation](images/carte-programmation.jpg)
 
